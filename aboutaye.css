@@ -1,0 +1,59 @@
+/* GENERAL */
+
+body {
+  background-color: #F5F5DC;
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+  font-family: "Gravitas One", serif;
+  outline: none; border: none;
+  text-transform: capitalize;
+  transition: 2s linear;
+}
+
+html {
+   scroll-behavior: smooth;
+   scroll-padding-top: 6rem;
+   overflow: hidden;
+}
+
+header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: #A8B67E;
+  padding: 2rem 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .logo {
+  font-size: 40px;
+  color:#F5F5DC;
+  font-weight: bolder;
+}
+
+header .logo span {
+  color: #FA2A55;
+}
+
+header .navbar a {
+  font-size: 1.5rem;
+  padding: 0 1rem;
+  color:#F5F5DC
+}
+
+header .navbar a:hover {
+  color: #FA2A55;
+}
+
+section {
+    margin: 10px auto;
+    gap: 10px;
+    max-width: 5000px;
+}
+.common-container {
+    border-radius: 10px;
+    height: 100%;
+}
+
+

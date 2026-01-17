@@ -1,0 +1,93 @@
+body {
+  background-color: #F5F5DC;
+  margin: 250px;
+  padding-bottom: 500px;
+  box-sizing: border-box;
+  outline: none; border: none;
+  text-transform: capitalize;
+  transition: 2s linear;
+}
+
+html {
+   scroll-behavior: smooth;
+   scroll-padding-top: 0.5rem;
+   overflow: auto;
+}
+
+header {
+  position: fixed;
+  top: 0; left: 0; right: 0; 
+  background: #A8B67E;
+  padding: 2rem 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header .logo {
+  font-size: 40px;
+  color:#F5F5DC;
+  font-weight: bolder;
+  font-family: "Gravitas One", serif;
+}
+
+header .logo span {
+  color: #FA2A55;
+}
+
+header .navbar a {
+  font-size: 1.5rem;
+  padding: 0 1rem;
+  color:#F5F5DC
+}
+
+header .navbar a:hover {
+  color: #FA2A55;
+}
+
+section {
+    margin: 10px auto;
+    gap: 10px;
+    max-width: 5000px;
+}
+.common-container {
+    border-radius: 10px;
+    height: 100%;
+}
+
+.container {
+      display: flex;
+      flex-direction: column; /* stack rows vertically */
+      gap: 20px;
+      max-width: 100%;
+    }
+
+    .row {
+      display: flex;
+      align-items: center; /* vertically align image & text */
+      font-size: 3em;
+      font-family: "Gravitas One", serif;
+      gap: 50px;
+    }
+
+    .row.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .row img {
+      width: 300px;
+      height: auto;
+      border-radius: 20px;
+    }
+
+     @media (max-width: 600px) {
+      .row,
+      .row.reverse {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+.title {
+  color:#FA2A55
+}
